@@ -1,0 +1,75 @@
+/* Calculator Container Card */
+.calculator-card {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 380px;
+  margin: 50px auto; /* Card ko screen par thoda adjust karne ke liye */
+}
+
+h2 {
+  color: #1e293b;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Form Groups and Labels */
+.input-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+/* Input Fields */
+input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #334155;
+  outline: none;
+}
+
+/* Calculate Button */
+button {
+  width: 100%;
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+/* Result Section Display */
+.result-section {
+  border-left: 4px solid #0284c7;
+  padding-left: 12px;
+}
+
+.result-section p {
+  font-size: 15px;
+  color: #64748b;
+}
+
+#emiResult {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0284c7;
+}
+
+
